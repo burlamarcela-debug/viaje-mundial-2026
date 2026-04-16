@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rumbo al Mundial 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="contenedor">
+   <div class="encabezado">
+  <img src="Logo-removebg-preview.png" alt="Logo de la escuela" class="logo">
+  <div>
+    <h1>Rumbo al Mundial 2026</h1>
+    <p class="subtitulo">Agencia de viajes inteligente</p>
+  </div>
+</div>
+
+    <div class="tarjeta">
+      <h2>1. Elegí una sede</h2>
+      <label for="sede">Ciudad sede:</label>
+      <select id="sede">
+        <option value="1200">Ciudad de México - Pasaje: 1200 USD</option>
+        <option value="1350">Guadalajara - Pasaje: 1350 USD</option>
+        <option value="1400">Monterrey - Pasaje: 1400 USD</option>
+        <option value="1600">Miami - Pasaje: 1600 USD</option>
+        <option value="1800">Nueva York / Nueva Jersey - Pasaje: 1800 USD</option>
+        <option value="1750">Los Ángeles - Pasaje: 1750 USD</option>
+      </select>
+    </div>
+
+    <div class="tarjeta">
+      <h2>2. Conversor de dólares a pesos</h2>
+      <label for="dolares">Cantidad de dólares:</label>
+      <input type="number" id="dolares" placeholder="Ej: 1000">
+
+      <label for="cotizacion">Cotización del dólar:</label>
+      <input type="number" id="cotizacion" value="1300">
+
+      <button onclick="convertirMoneda()">Convertir</button>
+      <p id="resultadoConversion"></p>
+    </div>
+
+    <div class="tarjeta">
+      <h2>3. Equipaje</h2>
+      <label for="valijas">Cantidad de valijas:</label>
+      <input type="number" id="valijas" placeholder="Ej: 2">
+
+      <label for="peso">Peso total de las valijas (kg):</label>
+      <input type="number" id="peso" placeholder="Ej: 40">
+
+      <p>Cada valija puede pesar hasta 23 kg.</p>
+    </div>
+
+    <div class="tarjeta">
+      <h2>4. Calcular viaje</h2>
+      <label for="personas">Cantidad de personas:</label>
+      <input type="number" id="personas" placeholder="Ej: 2">
+
+      <label for="dias">Cantidad de días:</label>
+      <input type="number" id="dias" placeholder="Ej: 7">
+
+      <button onclick="calcularViaje()">Calcular costo total</button>
+
+      <div id="resultadoFinal" class="resultado"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+<footer>
+  <p>Proyecto interdisciplinario de 6.º año - Educación Digital y Matemática</p>
+</footer>
+</html>
